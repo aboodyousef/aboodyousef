@@ -8,7 +8,8 @@
 
 <p align="center">
   <strong>Mobile development · Software architecture · Cloud technologies · AI integration</strong><br>
-  Computer Science degree
+  Computer Science degree<br>
+  <a href="https://aboodyousef.github.io/">Visit my professional portfolio</a>
 </p>
 
 ## About
