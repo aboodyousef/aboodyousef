@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Abdallah Al-Nawaiseh — Software Engineer</title>
+  <desc id="desc">A dark professional banner highlighting mobile development, software architecture, cloud technologies, and AI integration.</desc>
+  <defs>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <linearGradient id="wash" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#12334b" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#252148" stop-opacity=".42"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" rx="28" fill="#0b1120"/>
+  <rect x="12" y="12" width="1176" height="296" rx="24" fill="#111b2d" stroke="#29384e" stroke-width="2"/>
+  <path d="M740 12h424a24 24 0 0 1 24 24v248a24 24 0 0 1-24 24H844c-68-52-106-123-104-212z" fill="url(#wash)"/>
+  <path d="M740 12h424a24 24 0 0 1 24 24v248a24 24 0 0 1-24 24H844c-68-52-106-123-104-212z" fill="none" stroke="#26354b" stroke-width="2"/>
+  <g fill="none" stroke="url(#accent)" stroke-width="3" opacity=".78">
+    <path d="M850 77h75l32 32h54"/>
+    <path d="M840 233h81l42-42h60"/>
+    <path d="M984 77v42l28 28v42"/>
+    <circle cx="850" cy="77" r="6" fill="#38bdf8"/>
+    <circle cx="1011" cy="109" r="6" fill="#a78bfa"/>
+    <circle cx="840" cy="233" r="6" fill="#38bdf8"/>
+    <circle cx="1023" cy="191" r="6" fill="#a78bfa"/>
+  </g>
+  <g transform="translate(1002 72)">
+    <rect x="0" y="0" width="112" height="174" rx="22" fill="#17243a" stroke="url(#accent)" stroke-width="4"/>
+    <rect x="11" y="17" width="90" height="134" rx="13" fill="#0e1829" stroke="#33445d" stroke-width="2"/>
+    <path d="M38 9h36" stroke="#71839b" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="56" cy="162" r="5" fill="#71839b"/>
+    <path d="M27 57h42M27 76h58M27 95h36" stroke="#38bdf8" stroke-width="5" stroke-linecap="round"/>
+    <path d="M27 119l13 11 21-25" fill="none" stroke="#a78bfa" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="66" y="79" fill="#7dd3fc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="3">SOFTWARE ENGINEER</text>
+  <text x="64" y="145" fill="#f4f7fb" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="47" font-weight="700" letter-spacing="-1.4">Abdallah Al-Nawaiseh</text>
+  <text x="67" y="195" fill="#c0cde0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="20" font-weight="500">Mobile development  ·  Software architecture</text>
+  <text x="67" y="230" fill="#c0cde0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="20" font-weight="500">Cloud technologies  ·  AI integration</text>
+  <rect x="67" y="258" width="208" height="3" rx="2" fill="url(#accent)"/>
+  <text x="291" y="266" fill="#9aacbf" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="600" letter-spacing="1.4">COMPUTER SCIENCE</text>
+</svg>
