@@ -15,8 +15,8 @@
 
 I’m a Software Engineer focused on building thoughtful mobile products and
 growing my work across software architecture, cloud technologies, and AI
-integration. My public portfolio shows project-source implementations and
-clearly labels functionality that is not runtime-verified or connected.
+integration. My public projects demonstrate feature-oriented app structure,
+user-reviewed workflows, and focused automated checks.
 
 ## Skills by specialization
 
@@ -50,38 +50,39 @@ state have not been verified.
 ![Gemini](https://img.shields.io/badge/Gemini-Source%20integration-8E75B2?style=for-the-badge)
 
 NutriAI contains source for a Gemini food-recognition provider and USDA
-reference-data flow. Its live scanner AI analysis and AI assistant provider are
-not connected or verified in this build, so I describe this area as active
-learning and source exploration—not as a working AI product.
+reference-data flow. I treat AI integration as active learning and source
+exploration.
 
 ## Featured projects
 
 ### [NutriAI](https://github.com/aboodyousef/NutriAI)
 
-**A Flutter nutrition journal with meal capture, review, and nutrition-estimate
-source flows.**
+<a href="https://github.com/aboodyousef/NutriAI"><img src="https://raw.githubusercontent.com/aboodyousef/NutriAI/main/assets/branding/nutriai-wordmark.svg" alt="NutriAI" height="56"></a>
 
-- **Project work:** Flutter, Dart, GetX, Firebase source integrations, Hive CE,
-  feature-oriented architecture, and focused unit/widget tests.
-- **Honest status:** live scanner AI analysis and the AI assistant provider are
-  not connected or verified. Firebase runtime/deployment is also unverified.
-- [Repository and setup guide](https://github.com/aboodyousef/NutriAI)
+A Flutter nutrition journal demonstrating feature-first architecture, meal
+capture and review flows, nutrition calculations, and owner-scoped Firebase
+source integrations.
+
+- [Repository](https://github.com/aboodyousef/NutriAI)
   · [Architecture notes](https://github.com/aboodyousef/NutriAI/blob/main/docs/ARCHITECTURE.md)
   · [CI workflow](https://github.com/aboodyousef/NutriAI/actions/workflows/flutter-ci.yml)
 
+Live scanner AI analysis and the AI assistant provider are not connected or
+verified; see the repository README for the current scope.
+
 ### [SkillUp](https://github.com/aboodyousef/SkillUp)
 
-**A Flutter learning-platform project with course discovery, video lessons,
-progress, saved-course flows, and English/Arabic localization represented in
-source.**
+<a href="https://github.com/aboodyousef/SkillUp"><img src="https://raw.githubusercontent.com/aboodyousef/SkillUp/main/assets/images/png/skillUpLogo.png" alt="SkillUp" height="56"></a>
 
-- **Project work:** Flutter, Dart, GetX, Firebase integrations, and local
-  demo/mock data.
-- **Honest status:** mock data is enabled by default; live Firebase and
-  end-to-end app behavior are unverified.
-- [Repository and setup guide](https://github.com/aboodyousef/SkillUp)
+A Flutter learning-platform project with course discovery, lesson playback,
+progress and saved-course flows, plus English/Arabic localization in source.
+
+- [Repository](https://github.com/aboodyousef/SkillUp)
   · [Architecture overview](https://github.com/aboodyousef/SkillUp/blob/main/docs/ARCHITECTURE.md)
   · [CI workflow](https://github.com/aboodyousef/SkillUp/actions/workflows/flutter-ci.yml)
+
+Mock data is enabled by default; Firebase runtime status is documented in the
+project README.
 
 ## Verified CI and testing
 
@@ -108,12 +109,3 @@ I’m open to local software engineering opportunities in Amman/Jordan and to
 remote roles. My target areas are Flutter/mobile development, software
 architecture, Firebase-backed cloud applications, and AI integration as an
 area of ongoing learning.
-
-## Public GitHub activity
-
-The live counters below reflect public GitHub data, served through Shields.io
-and subject to its cache. They are intentionally kept out of the introduction.
-
-[![GitHub followers](https://img.shields.io/github/followers/aboodyousef?label=Followers&style=flat)](https://github.com/aboodyousef?tab=followers)
-[![NutriAI stars](https://img.shields.io/github/stars/aboodyousef/NutriAI?label=NutriAI%20stars&style=flat)](https://github.com/aboodyousef/NutriAI)
-[![SkillUp stars](https://img.shields.io/github/stars/aboodyousef/SkillUp?label=SkillUp%20stars&style=flat)](https://github.com/aboodyousef/SkillUp)
